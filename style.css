@@ -972,6 +972,382 @@ blink .6s step-end infinite;
     color:white;
     font-size:20px;
 }
+/*================================
+        PROJECTS SECTION
+================================*/
+
+.projects {
+
+    position: relative;
+
+    background: #232323;
+
+    padding: 120px 8%;
+
+    overflow: hidden;
+
+}
+
+
+/*================================
+        BACKGROUND TITLE
+================================*/
+
+.projects .section-bg {
+
+    position: absolute;
+
+    top: 25px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    font-size: 150px;
+
+    font-weight: 800;
+
+    color: white;
+
+    opacity: .04;
+
+    letter-spacing: 10px;
+
+    white-space: nowrap;
+
+    user-select: none;
+
+}
+
+
+/*================================
+        SECTION HEADING
+================================*/
+
+.projects .section-heading {
+
+    position: relative;
+
+    z-index: 2;
+
+    text-align: center;
+
+    margin-bottom: 70px;
+
+}
+
+
+.projects .section-heading span {
+
+    color: #9AA36A;
+
+    font-size: 18px;
+
+    letter-spacing: 5px;
+
+}
+
+
+.projects .section-heading h2 {
+
+    color: white;
+
+    font-size: 45px;
+
+    margin-top: 15px;
+
+}
+
+
+.projects .section-heading p {
+
+    color: #CFCFCF;
+
+    font-size: 16px;
+
+    margin-top: 18px;
+
+}
+
+
+/*================================
+        PROJECTS CONTAINER
+================================*/
+
+.projects-container {
+
+    position: relative;
+
+    z-index: 2;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+
+}
+
+
+/*================================
+        PROJECT CARD
+================================*/
+
+.project-card {
+
+    background: #343434;
+
+    border: 1px solid rgba(122, 132, 80, .30);
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    transition: .4s;
+
+}
+
+
+.project-card:hover {
+
+    transform: translateY(-10px);
+
+    border-color: #7A8450;
+
+    box-shadow:
+
+        0 20px 45px rgba(0, 0, 0, .35),
+
+        0 0 25px rgba(122, 132, 80, .15);
+
+}
+
+
+/*================================
+        PROJECT IMAGE
+================================*/
+
+.project-image {
+
+    width: 100%;
+
+    height: 220px;
+
+    overflow: hidden;
+
+}
+
+
+.project-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: .5s;
+
+}
+
+
+.project-card:hover .project-image img {
+
+    transform: scale(1.08);
+
+}
+
+
+/*================================
+        PROJECT CONTENT
+================================*/
+
+.project-content {
+
+    padding: 25px;
+
+}
+
+
+.project-content h3 {
+
+    color: white;
+
+    font-size: 24px;
+
+    margin-bottom: 12px;
+
+}
+
+
+.project-content p {
+
+    color: #CFCFCF;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    min-height: 80px;
+
+}
+
+
+/*================================
+        TECHNOLOGIES
+================================*/
+
+.technologies {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    margin: 20px 0;
+
+}
+
+
+.technologies span {
+
+    background: #232323;
+
+    color: #9AA36A;
+
+    border: 1px solid rgba(154, 163, 106, .3);
+
+    padding: 6px 12px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+}
+
+
+/*================================
+        PROJECT BUTTON
+================================*/
+
+.project-buttons {
+
+    display: flex;
+
+    gap: 12px;
+
+    margin-top: 20px;
+
+}
+
+
+.project-buttons a {
+
+    display: inline-flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 11px 20px;
+
+    border-radius: 25px;
+
+    background: #7A8450;
+
+    color: white;
+
+    font-size: 14px;
+
+    transition: .3s;
+
+}
+
+
+.project-buttons a i {
+
+    font-size: 16px;
+
+}
+
+
+.project-buttons a:hover {
+
+    background: #9AA36A;
+
+    transform: translateY(-3px);
+
+}
+
+
+/*================================
+        TABLET
+================================*/
+
+@media (max-width: 1000px) {
+
+    .projects-container {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+}
+
+
+/*================================
+        MOBILE
+================================*/
+
+@media (max-width: 650px) {
+
+    .projects {
+
+        padding: 90px 5%;
+
+    }
+
+
+    .projects .section-bg {
+
+        font-size: 70px;
+
+    }
+
+
+    .projects .section-heading h2 {
+
+        font-size: 32px;
+
+    }
+
+
+    .projects-container {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .project-image {
+
+        height: 200px;
+
+    }
+
+
+    .project-buttons a {
+
+        width: 100%;
+
+    }
+
+}
 /*==========================
         CONTACT
 ==========================*/
